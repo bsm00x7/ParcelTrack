@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <style>
+    .primary { fill: #4361ee; }
+    .secondary { fill: #3f37c9; }
+    .accent { fill: #4895ef; }
+    .light { fill: #ffffff; }
+    .medium { fill: #e9ecef; }
+  </style>
+  <!-- Background elements -->
+  <circle cx="400" cy="300" r="250" class="medium" opacity="0.1"/>
+  <circle cx="400" cy="300" r="200" class="medium" opacity="0.1"/>
+  
+  <!-- Delivery van -->
+  <g transform="translate(250, 200)">
+    <!-- Van body -->
+    <path d="M50 200h200l50-80V80h-100l-50-30H50c-27.6 0-50 22.4-50 50v50c0 27.6 22.4 50 50 50z" class="primary"/>
+    <!-- Window -->
+    <path d="M150 80h100v40h-100z" class="light" opacity="0.9"/>
+    <!-- Wheels -->
+    <circle cx="80" cy="200" r="30" class="secondary"/>
+    <circle cx="250" cy="200" r="30" class="secondary"/>
+    <circle cx="80" cy="200" r="15" class="light"/>
+    <circle cx="250" cy="200" r="15" class="light"/>
+  </g>
+
+  <!-- Package -->
+  <g transform="translate(450, 250)">
+    <path d="M0 0h100v100h-100z" class="accent"/>
+    <path d="M0 0l50-30l100 0l-50 30z" class="secondary"/>
+    <path d="M100 0l50-30v100l-50 30z" class="primary"/>
+    <!-- Package details -->
+    <rect x="20" y="30" width="60" height="10" class="light" opacity="0.5"/>
+    <rect x="20" y="50" width="40" height="10" class="light" opacity="0.5"/>
+  </g>
+
+  <!-- Flying packages -->
+  <g transform="translate(150, 150)">
+    <g transform="rotate(-15)">
+      <rect width="50" height="50" class="accent"/>
+      <path d="M0 0l25-15l50 0l-25 15z" class="secondary"/>
+      <path d="M50 0l25-15v50l-25 15z" class="primary"/>
+    </g>
+  </g>
+  <g transform="translate(600, 150)">
+    <g transform="rotate(15)">
+      <rect width="40" height="40" class="accent"/>
+      <path d="M0 0l20-12l40 0l-20 12z" class="secondary"/>
+      <path d="M40 0l20-12v40l-20 12z" class="primary"/>
+    </g>
+  </g>
+
+  <!-- Location pin -->
+  <g transform="translate(450, 150)">
+    <path d="M0 0 C0-50 50-50 50 0 L25 50 Z" class="primary"/>
+    <circle cx="25" cy="0" r="10" class="light"/>
+  </g>
+</svg>

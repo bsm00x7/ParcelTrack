@@ -1,0 +1,220 @@
+/* 
+* Courier Management System Custom Styles
+* Created: April 2025
+*/
+
+/* General Styles */
+body {
+  background-color: #f4f6f9;
+}
+
+/* Custom Card Styles */
+.card-primary.card-outline {
+  border-top: 3px solid #007bff;
+}
+
+.card-success.card-outline {
+  border-top: 3px solid #28a745;
+}
+
+.card-info.card-outline {
+  border-top: 3px solid #17a2b8;
+}
+
+.card-warning.card-outline {
+  border-top: 3px solid #ffc107;
+}
+
+.card-danger.card-outline {
+  border-top: 3px solid #dc3545;
+}
+
+/* Dashboard Stats */
+.small-box .icon > i.fa {
+  font-size: 70px;
+  top: 20px;
+}
+
+/* Parcel Status Colors */
+.status-collected {
+  background-color: #6c757d !important;
+  color: white !important;
+}
+
+.status-in-transit {
+  background-color: #17a2b8 !important;
+  color: white !important;
+}
+
+.status-out-for-delivery {
+  background-color: #ffc107 !important;
+  color: black !important;
+}
+
+.status-delivered {
+  background-color: #28a745 !important;
+  color: white !important;
+}
+
+.status-failed-delivery {
+  background-color: #dc3545 !important;
+  color: white !important;
+}
+
+.status-canceled {
+  background-color: #6c757d !important;
+  color: white !important;
+}
+
+/* Form Validation Styling */
+.was-validated .form-control:invalid,
+.form-control.is-invalid {
+  border-color: #dc3545;
+  padding-right: calc(1.5em + 0.75rem);
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' fill='none' stroke='%23dc3545' viewBox='0 0 12 12'%3e%3ccircle cx='6' cy='6' r='4.5'/%3e%3cpath stroke-linejoin='round' d='M5.8 3.6h.4L6 6.5z'/%3e%3ccircle cx='6' cy='8.2' r='.6' fill='%23dc3545' stroke='none'/%3e%3c/svg%3e");
+  background-repeat: no-repeat;
+  background-position: right calc(0.375em + 0.1875rem) center;
+  background-size: calc(0.75em + 0.375rem) calc(0.75em + 0.375rem);
+}
+
+/* Custom Timeline Styles */
+.timeline .timeline-item .timeline-header {
+  font-weight: bold;
+}
+
+/* Custom Login Page Style */
+.login-page, .register-page {
+  background: linear-gradient(135deg, #0072ff, #00c6ff);
+}
+
+.login-box, .register-box {
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Typography Enhancements */
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 600;
+}
+
+/* Management Navigation */
+.nav-main-heading {
+  padding: 0.75rem 1rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.nav-main-submenu {
+  padding-left: 2.5rem;
+  list-style: none;
+  margin: 0;
+}
+
+.nav-main-submenu .nav-main-link {
+  padding: 0.5rem 1rem;
+  font-size: 0.95rem;
+  display: flex;
+  align-items: center;
+  color: #495057;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.nav-main-submenu .nav-main-item {
+  margin: 0.25rem 0;
+}
+
+/* Transaction-specific styles */
+.nav-main-submenu .nav-main-link[href="/transaction/global/search/"],
+.nav-main-submenu .nav-main-link[href="/transaction/admin/add/"],
+.nav-main-submenu .nav-main-link[href="/transaction/cancel/return/"] {
+  padding-left: 0.75rem;
+}
+
+.nav-main-link-icon {
+  margin-right: 0.75rem;
+  width: 1.25rem;
+  text-align: center;
+}
+
+.nav-main-link.active {
+  background-color: rgba(0, 123, 255, 0.1);
+  color: #007bff;
+}
+
+.nav-main-link:hover {
+  background-color: rgba(0, 123, 255, 0.08);
+  color: #007bff;
+}
+
+.badge.text-bg-warning {
+  background-color: #ffc107 !important;
+  color: #212529 !important;
+  font-size: 0.75rem;
+  padding: 0.25rem 0.5rem;
+  margin-left: 0.5rem;
+  border-radius: 0.2rem;
+}
+
+/* Print Styles */
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  
+  .print-only {
+    display: block !important;
+  }
+  
+  .print-full-width {
+    width: 100% !important;
+  }
+}
+
+/* Custom Table Styles */
+.table-hover-primary tbody tr:hover {
+  background-color: rgba(0, 123, 255, 0.1);
+}
+
+/* Custom Form Elements */
+.custom-checkbox .custom-control-input:checked ~ .custom-control-label::before {
+  background-color: #007bff;
+}
+
+/* Signature Pad */
+#signature-pad {
+  width: 100%;
+  height: 150px;
+  background-color: white;
+}
+
+/* Track Parcel Page */
+.tracking-status-block {
+  margin-bottom: 20px;
+  padding: 15px;
+  border-radius: 5px;
+}
+
+/* Custom Buttons */
+.btn-scan {
+  background-color: #6f42c1;
+  border-color: #6610f2;
+  color: #fff;
+}
+
+.btn-scan:hover {
+  background-color: #6610f2;
+  color: #fff;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 767.98px) {
+  .mobile-hide {
+    display: none;
+  }
+  
+  .mobile-full-width {
+    width: 100% !important;
+  }
+}
